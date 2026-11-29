@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-11-24T09:25:08.053154+00:00",
+  "timestamp": "2026-11-29T06:50:11.377804+00:00",
   "repo": "ietf-wg-aipref/drafts",
   "labels": [
     {
@@ -14951,7 +14951,7 @@
       "labels": [],
       "body": "This is just to sketch out a version of what Alissa just proposed on #254. It is primarily an editorial tweak to the proposed text there, so I am not suggesting that #249 would be closed by this yet.\n\nPutting this in place so that there is something more concrete for discussion.\n\nCloses #254.",
       "createdAt": "2026-11-11T04:26:13Z",
-      "updatedAt": "2026-11-23T21:36:43Z",
+      "updatedAt": "2026-11-28T12:20:46Z",
       "baseRepository": "ietf-wg-aipref/drafts",
       "baseRefName": "main",
       "baseRefOid": "63cd65c4a49d2f5c67bcee25d1057b21d999714a",
@@ -14997,6 +14997,13 @@
           "body": "@frmoretto pointed me to this discussion in relation to my proposed draft, [AI Preferences for Real-Time Protocol Bindings](https://datatracker.ietf.org/doc/draft-altanai-aipref-realtime-protocol-bindings/). I\u2019m adding this comment as a cross-reference so I can track the discussion later.\r\n\r\nMy proposal operates at the protocol-binding layer: associating explicitly expressed preferences with SIP dialogs and SDP media descriptions, and conveying and updating those preferences through signaling. It does not infer user intent or independently determine whether content qualifies as \u201cuser-chosen input.\u201d The preference-classification question discussed here is therefore outside of my scope.. ",
           "createdAt": "2026-11-23T21:36:43Z",
           "updatedAt": "2026-11-23T21:36:43Z"
+        },
+        {
+          "author": "coopdanger",
+          "authorAssociation": "NONE",
+          "body": "Another attempt at this, which tries to reflect the recent comments:\r\n\r\n> User-chosen input: An input to a generative AI model that the user directs the model to use. The model may obtain the input in one of two ways: (1) directly from the user (e.g., via file upload), or (2) by following an unambiguous reference (e.g., a URL) provided or selected by the user, where the user is authorized to access the asset to which the reference refers.",
+          "createdAt": "2026-11-28T12:20:09Z",
+          "updatedAt": "2026-11-28T12:20:46Z"
         }
       ],
       "reviews": [
