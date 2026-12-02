@@ -649,6 +649,7 @@ This document has no IANA actions.
 
 The following individuals made significant contributions to this document:
 
+* {{{Alissa Cooper}}}
 * {{{Cullen Miller}}}
 * {{{Erin Simon}}}
 * {{{Felix Reda}}}
