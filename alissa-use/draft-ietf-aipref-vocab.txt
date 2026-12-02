@@ -5,8 +5,8 @@
 AI Preferences                                                 P. Keller
 Internet-Draft                                               Open Future
 Intended status: Standards Track                         M. Thomson, Ed.
-Expires: 15 May 2027                                             Mozilla
-                                                        11 November 2026
+Expires: 5 June 2027                                             Mozilla
+                                                         2 December 2026
 
 
             A Vocabulary For Expressing AI Usage Preferences
@@ -59,7 +59,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 15 May 2027.
+   This Internet-Draft will expire on 5 June 2027.
 
 Copyright Notice
 
@@ -298,16 +298,19 @@ Table of Contents
    Using an asset as input to a generative AI model, other than
    user-chosen input.
 
-   User-chosen input is defined as any input to a generative AI model
-   that consists of either:
+   User-chosen input is any input to a generative AI model that a user
+   directs the model to use, either:
 
    1.  an asset that the user provides directly to the model (e.g., via
        file upload),
 
-   2.  a URL that the user provides directly to the model, or
+   2.  an asset the model acquires by following an unambiguous reference
+       (such as a URL) provided or selected by the user.
 
-   3.  a URL that the model suggests to the user and that the user
-       chooses to select as input to the model.
+   This exclusion for user-chosen input is based on the user explicitly
+   authorizing use.  To that end, following a reference cannot use
+   authentication or authorization that would not be available to the
+   user.
 
 
    // NOTE: Issue 249 (https://github.com/ietf-wg-aipref/drafts/
@@ -630,9 +633,9 @@ Table of Contents
 
    [ATTACH]   Illyes, G. and M. Thomson, Ed., "A Vocabulary For
               Expressing AI Usage Preferences", Work in Progress,
-              Internet-Draft, draft-ietf-aipref-attach, 11 November
-              2026, <https://datatracker.ietf.org/doc/html/draft-ietf-
-              aipref-attach>.
+              Internet-Draft, draft-ietf-aipref-attach, 2 December 2026,
+              <https://datatracker.ietf.org/doc/html/draft-ietf-aipref-
+              attach>.
 
    [UTF8]     Yergeau, F., "UTF-8, a transformation format of ISO
               10646", STD 63, RFC 3629, DOI 10.17487/RFC3629, November
@@ -643,6 +646,7 @@ Acknowledgments
    The following individuals made significant contributions to this
    document:
 
+   *  Alissa Cooper
    *  Cullen Miller
    *  Erin Simon
    *  Felix Reda
@@ -665,8 +669,9 @@ Index
             Section 3.1, Paragraph 2; Section 3.1, Paragraph 3;
             Section 3.1, Paragraph 5; Section 4.1, Paragraph 1;
             Section 4.2, Paragraph 1; Section 4.2, Paragraph 3.1.1;
-            Section 4.3, Paragraph 1; Section 4.3, Paragraph 3.1.1;
-            Section 4.3, Paragraph 3.2.1; Section 5.2, Paragraph 3
+            Section 4.2, Paragraph 3.2.1; Section 4.3, Paragraph 1;
+            Section 4.3, Paragraph 3.1.1; Section 4.3, Paragraph 3.2.1;
+            Section 5.2, Paragraph 3
          assets  Section Abstract, Paragraph 1; Section 1, Paragraph 1;
             Section 1, Paragraph 4; Section 3, Paragraph 2; Section 3.1,
             Paragraph 1; Section 3.1, Paragraph 7; Section 3.3,
@@ -686,7 +691,7 @@ Index
       U
 
          user-chosen input  Section 4.2, Paragraph 1; *_Section 4.2,
-            Paragraph 2_*
+            Paragraph 2_*; Section 4.2, Paragraph 4
 
 Authors' Addresses
 

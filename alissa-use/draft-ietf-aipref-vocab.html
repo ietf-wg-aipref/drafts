@@ -21,13 +21,13 @@ of restrictions or permissions for use of digital  assets  by such systems.
 <!-- Generator version information:
   xml2rfc 3.35.0
     Python 3.14.10
-    ConfigArgParse 1.9.0
+    ConfigArgParse 1.10.1
     google-i18n-address 3.1.1
     intervaltree 3.2.1
     Jinja2 3.1.6
     lxml 6.1.1
     natsort 8.4.0
-    platformdirs 4.14.3
+    platformdirs 4.14.7
     pycountry 24.6.1
     PyYAML 6.0.3
     requests 2.33.1
@@ -1047,11 +1047,11 @@ svg {
 <thead><tr>
 <td class="left">Internet-Draft</td>
 <td class="center">AI Preference Vocabulary</td>
-<td class="right">November 2026</td>
+<td class="right">December 2026</td>
 </tr></thead>
 <tfoot><tr>
 <td class="left">Keller &amp; Thomson</td>
-<td class="center">Expires 15 May 2027</td>
+<td class="center">Expires 5 June 2027</td>
 <td class="right">[Page]</td>
 </tr></tfoot>
 </table>
@@ -1064,12 +1064,12 @@ svg {
 <dd class="internet-draft">draft-ietf-aipref-vocab-latest</dd>
 <dt class="label-published">Published:</dt>
 <dd class="published">
-<time datetime="2026-11-11" class="published">11 November 2026</time>
+<time datetime="2026-12-02" class="published">2 December 2026</time>
     </dd>
 <dt class="label-intended-status">Intended Status:</dt>
 <dd class="intended-status">Standards Track</dd>
 <dt class="label-expires">Expires:</dt>
-<dd class="expires"><time datetime="2027-05-15">15 May 2027</time></dd>
+<dd class="expires"><time datetime="2027-06-05">5 June 2027</time></dd>
 <dt class="label-authors">Authors:</dt>
 <dd class="authors">
 <div class="author">
@@ -1133,7 +1133,7 @@ of restrictions or permissions for use of digital <span id="iref-assets-2" class
         time. It is inappropriate to use Internet-Drafts as reference
         material or to cite them other than as "work in progress."<a href="#section-boilerplate.1-3" class="pilcrow">¶</a></p>
 <p id="section-boilerplate.1-4">
-        This Internet-Draft will expire on 15 May 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
+        This Internet-Draft will expire on 5 June 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="copyright">
@@ -1493,8 +1493,8 @@ even if the model is capable of generative tasks.<a href="#section-4.1-2" class=
 other than <span id="iref-user-chosen-input-23" class="iref"></span><a href="#dfn-user-input" class="internal xref">user-chosen input</a>.<a href="#section-4.2-1" class="pilcrow">¶</a></p>
 <div id="dfn-user-input">
 <p id="section-4.2-2"><span id="iref-user-chosen-input-24" class="iref"></span>
-User-chosen input is defined as any input to a <span id="iref-generative-ai-model-25" class="iref"></span><a href="#dfn-genai" class="internal xref">generative AI model</a>
-that consists of either:<a href="#section-4.2-2" class="pilcrow">¶</a></p>
+User-chosen input is any input to a <span id="iref-generative-ai-model-25" class="iref"></span><a href="#dfn-genai" class="internal xref">generative AI model</a>
+that a user directs the model to use, either:<a href="#section-4.2-2" class="pilcrow">¶</a></p>
 </div>
 <ol start="1" type="1" class="normal type-1" id="section-4.2-3">
 <li id="section-4.2-3.1">
@@ -1502,18 +1502,20 @@ that consists of either:<a href="#section-4.2-2" class="pilcrow">¶</a></p>
 (e.g., via file upload),<a href="#section-4.2-3.1.1" class="pilcrow">¶</a></p>
 </li>
           <li id="section-4.2-3.2">
-            <p id="section-4.2-3.2.1">a URL that the user provides directly to the model, or<a href="#section-4.2-3.2.1" class="pilcrow">¶</a></p>
-</li>
-          <li id="section-4.2-3.3">
-            <p id="section-4.2-3.3.1">a URL that the model suggests to the user
-and that the user chooses to select as input to the model.<a href="#section-4.2-3.3.1" class="pilcrow">¶</a></p>
+            <p id="section-4.2-3.2.1">an <span id="iref-asset-27" class="iref"></span><a href="#dfn-asset" class="internal xref">asset</a> the model acquires by following
+an unambiguous reference (such as a URL)
+provided or selected by the user.<a href="#section-4.2-3.2.1" class="pilcrow">¶</a></p>
 </li>
         </ol>
-<p id="section-4.2-4"><span class="cref" id="_249">NOTE: <a href="https://github.com/ietf-wg-aipref/drafts/issues/249">Issue 249</a>
+<p id="section-4.2-4">This exclusion for <span id="iref-user-chosen-input-28" class="iref"></span><a href="#dfn-user-input" class="internal xref">user-chosen input</a>
+is based on the user explicitly authorizing use.
+To that end, following a reference cannot use
+authentication or authorization that would not be available to the user.<a href="#section-4.2-4" class="pilcrow">¶</a></p>
+<p id="section-4.2-5"><span class="cref" id="_249">NOTE: <a href="https://github.com/ietf-wg-aipref/drafts/issues/249">Issue 249</a>
 addresses the question of whether "direct"
-includes referencing assets, by URL or other means.</span><a href="#section-4.2-4" class="pilcrow">¶</a></p>
-<p id="section-4.2-5">This does not include any use that is included
-in the AI Training usage category (<a href="#train-ai" class="auto internal xref">Section 4.1</a>).<a href="#section-4.2-5" class="pilcrow">¶</a></p>
+includes referencing assets, by URL or other means.</span><a href="#section-4.2-5" class="pilcrow">¶</a></p>
+<p id="section-4.2-6">This does not include any use that is included
+in the AI Training usage category (<a href="#train-ai" class="auto internal xref">Section 4.1</a>).<a href="#section-4.2-6" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="search">
@@ -1521,38 +1523,38 @@ in the AI Training usage category (<a href="#train-ai" class="auto internal xref
         <h3 id="name-search">
 <a href="#section-4.3" class="section-number selfRef">4.3. </a><a href="#name-search" class="section-name selfRef">Search</a>
         </h3>
-<p id="section-4.3-1">Using an <span id="iref-asset-27" class="iref"></span><a href="#dfn-asset" class="internal xref">asset</a> in an application
+<p id="section-4.3-1">Using an <span id="iref-asset-29" class="iref"></span><a href="#dfn-asset" class="internal xref">asset</a> in an application
 where the primary purpose of the application
-is to select <span id="iref-assets-28" class="iref"></span><a href="#dfn-asset" class="internal xref">assets</a>
-and direct users to the location of those <span id="iref-assets-29" class="iref"></span><a href="#dfn-asset" class="internal xref">assets</a>.<a href="#section-4.3-1" class="pilcrow">¶</a></p>
+is to select <span id="iref-assets-30" class="iref"></span><a href="#dfn-asset" class="internal xref">assets</a>
+and direct users to the location of those <span id="iref-assets-31" class="iref"></span><a href="#dfn-asset" class="internal xref">assets</a>.<a href="#section-4.3-1" class="pilcrow">¶</a></p>
 <p id="section-4.3-2">This category of use only applies under the following conditions:<a href="#section-4.3-2" class="pilcrow">¶</a></p>
 <ul class="normal">
 <li class="normal" id="section-4.3-3.1">
-            <p id="section-4.3-3.1.1">Where the presentation of an <span id="iref-asset-30" class="iref"></span><a href="#dfn-asset" class="internal xref">asset</a> in search output --
+            <p id="section-4.3-3.1.1">Where the presentation of an <span id="iref-asset-32" class="iref"></span><a href="#dfn-asset" class="internal xref">asset</a> in search output --
 if selected for presentation --
 includes a direct reference or link
-to the original location from which the <span id="iref-asset-31" class="iref"></span><a href="#dfn-asset" class="internal xref">asset</a> was retrieved.<a href="#section-4.3-3.1.1" class="pilcrow">¶</a></p>
+to the original location from which the <span id="iref-asset-33" class="iref"></span><a href="#dfn-asset" class="internal xref">asset</a> was retrieved.<a href="#section-4.3-3.1.1" class="pilcrow">¶</a></p>
 </li>
           <li class="normal" id="section-4.3-3.2">
-            <p id="section-4.3-3.2.1">When excerpts from the <span id="iref-asset-32" class="iref"></span><a href="#dfn-asset" class="internal xref">asset</a> are displayed
+            <p id="section-4.3-3.2.1">When excerpts from the <span id="iref-asset-34" class="iref"></span><a href="#dfn-asset" class="internal xref">asset</a> are displayed
 they serve to assist users
 in evaluating the relevance of the result.<a href="#section-4.3-3.2.1" class="pilcrow">¶</a></p>
 </li>
         </ul>
-<p id="section-4.3-4">This category does not include the use of <span id="iref-assets-33" class="iref"></span><a href="#dfn-asset" class="internal xref">assets</a>
+<p id="section-4.3-4">This category does not include the use of <span id="iref-assets-35" class="iref"></span><a href="#dfn-asset" class="internal xref">assets</a>
 to generate summaries.<a href="#section-4.3-4" class="pilcrow">¶</a></p>
-<p id="section-4.3-5">Displaying titles or excerpts from <span id="iref-assets-34" class="iref"></span><a href="#dfn-asset" class="internal xref">assets</a>,
+<p id="section-4.3-5">Displaying titles or excerpts from <span id="iref-assets-36" class="iref"></span><a href="#dfn-asset" class="internal xref">assets</a>,
 changes to improve accessibility,
 such as translation, transcription, or text-to-speech,
 are included in this category.<a href="#section-4.3-5" class="pilcrow">¶</a></p>
 <p id="section-4.3-6">A preference to allow this category of use
 includes allowing any processing internal to the application
-that is performed on <span id="iref-assets-35" class="iref"></span><a href="#dfn-asset" class="internal xref">assets</a>.
+that is performed on <span id="iref-assets-37" class="iref"></span><a href="#dfn-asset" class="internal xref">assets</a>.
 Allowing this processing is conditional on the outputs of any processing
 being exclusively used by the search application
 according to the other restrictions in this section.
 Allowed processing therefore includes the training of AI models
-using the <span id="iref-assets-36" class="iref"></span><a href="#dfn-asset" class="internal xref">assets</a>
+using the <span id="iref-assets-38" class="iref"></span><a href="#dfn-asset" class="internal xref">assets</a>
 and the use of those models
 provided that the resulting models
 and their outputs
@@ -1653,8 +1655,8 @@ statements of preference.<a href="#section-5.2-2.2.1" class="pilcrow">¶</a></p>
 </li>
         </ul>
 <p id="section-5.2-3">For instance, a statement of preferences might indicate a preference
-to disallow a category of use for an <span id="iref-asset-37" class="iref"></span><a href="#dfn-asset" class="internal xref">asset</a>.
-If arrangements, such as legal agreements, exist that explicitly permit the use of that <span id="iref-asset-38" class="iref"></span><a href="#dfn-asset" class="internal xref">asset</a>,
+to disallow a category of use for an <span id="iref-asset-39" class="iref"></span><a href="#dfn-asset" class="internal xref">asset</a>.
+If arrangements, such as legal agreements, exist that explicitly permit the use of that <span id="iref-asset-40" class="iref"></span><a href="#dfn-asset" class="internal xref">asset</a>,
 those arrangements likely apply despite the existence of machine-readable statements of preference,
 unless the terms of the arrangement explicitly say otherwise.<a href="#section-5.2-3" class="pilcrow">¶</a></p>
 </section>
@@ -1957,7 +1959,7 @@ is subject to the security considerations in <span><a href="https://rfc-editor.o
 <dl class="references">
 <dt id="ATTACH">[ATTACH]</dt>
         <dd>
-<span class="refAuthor">Illyes, G.</span> and <span class="refAuthor">M. Thomson, Ed.</span>, <span class="refTitle">"A Vocabulary For Expressing AI Usage Preferences"</span>, <span class="refContent">Work in Progress</span>, <span class="seriesInfo">Internet-Draft, draft-ietf-aipref-attach</span>, <time datetime="2026-11-11" class="refDate">11 November 2026</time>, <span>&lt;<a href="https://datatracker.ietf.org/doc/html/draft-ietf-aipref-attach">https://datatracker.ietf.org/doc/html/draft-ietf-aipref-attach</a>&gt;</span>. </dd>
+<span class="refAuthor">Illyes, G.</span> and <span class="refAuthor">M. Thomson, Ed.</span>, <span class="refTitle">"A Vocabulary For Expressing AI Usage Preferences"</span>, <span class="refContent">Work in Progress</span>, <span class="seriesInfo">Internet-Draft, draft-ietf-aipref-attach</span>, <time datetime="2026-12-02" class="refDate">2 December 2026</time>, <span>&lt;<a href="https://datatracker.ietf.org/doc/html/draft-ietf-aipref-attach">https://datatracker.ietf.org/doc/html/draft-ietf-aipref-attach</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 <dt id="UTF8">[UTF8]</dt>
       <dd>
@@ -1976,37 +1978,40 @@ is subject to the security considerations in <span><a href="https://rfc-editor.o
 <p id="appendix-A-1">The following individuals made significant contributions to this document:<a href="#appendix-A-1" class="pilcrow">¶</a></p>
 <ul class="compact">
 <li class="compact" id="appendix-A-2.1">
-          <p id="appendix-A-2.1.1"><span class="contact-name">Cullen Miller</span><a href="#appendix-A-2.1.1" class="pilcrow">¶</a></p>
+          <p id="appendix-A-2.1.1"><span class="contact-name">Alissa Cooper</span><a href="#appendix-A-2.1.1" class="pilcrow">¶</a></p>
 </li>
         <li class="compact" id="appendix-A-2.2">
-          <p id="appendix-A-2.2.1"><span class="contact-name">Erin Simon</span><a href="#appendix-A-2.2.1" class="pilcrow">¶</a></p>
+          <p id="appendix-A-2.2.1"><span class="contact-name">Cullen Miller</span><a href="#appendix-A-2.2.1" class="pilcrow">¶</a></p>
 </li>
         <li class="compact" id="appendix-A-2.3">
-          <p id="appendix-A-2.3.1"><span class="contact-name">Felix Reda</span><a href="#appendix-A-2.3.1" class="pilcrow">¶</a></p>
+          <p id="appendix-A-2.3.1"><span class="contact-name">Erin Simon</span><a href="#appendix-A-2.3.1" class="pilcrow">¶</a></p>
 </li>
         <li class="compact" id="appendix-A-2.4">
-          <p id="appendix-A-2.4.1"><span class="contact-name">Kevin Kelley</span><a href="#appendix-A-2.4.1" class="pilcrow">¶</a></p>
+          <p id="appendix-A-2.4.1"><span class="contact-name">Felix Reda</span><a href="#appendix-A-2.4.1" class="pilcrow">¶</a></p>
 </li>
         <li class="compact" id="appendix-A-2.5">
-          <p id="appendix-A-2.5.1"><span class="contact-name">Krishna Madhavan</span><a href="#appendix-A-2.5.1" class="pilcrow">¶</a></p>
+          <p id="appendix-A-2.5.1"><span class="contact-name">Kevin Kelley</span><a href="#appendix-A-2.5.1" class="pilcrow">¶</a></p>
 </li>
         <li class="compact" id="appendix-A-2.6">
-          <p id="appendix-A-2.6.1"><span class="contact-name">Laurent Le Meur</span><a href="#appendix-A-2.6.1" class="pilcrow">¶</a></p>
+          <p id="appendix-A-2.6.1"><span class="contact-name">Krishna Madhavan</span><a href="#appendix-A-2.6.1" class="pilcrow">¶</a></p>
 </li>
         <li class="compact" id="appendix-A-2.7">
-          <p id="appendix-A-2.7.1"><span class="contact-name">Leonard Rosenthol</span><a href="#appendix-A-2.7.1" class="pilcrow">¶</a></p>
+          <p id="appendix-A-2.7.1"><span class="contact-name">Laurent Le Meur</span><a href="#appendix-A-2.7.1" class="pilcrow">¶</a></p>
 </li>
         <li class="compact" id="appendix-A-2.8">
-          <p id="appendix-A-2.8.1"><span class="contact-name">Lila Bailey</span><a href="#appendix-A-2.8.1" class="pilcrow">¶</a></p>
+          <p id="appendix-A-2.8.1"><span class="contact-name">Leonard Rosenthol</span><a href="#appendix-A-2.8.1" class="pilcrow">¶</a></p>
 </li>
         <li class="compact" id="appendix-A-2.9">
-          <p id="appendix-A-2.9.1"><span class="contact-name">Nate Hake</span><a href="#appendix-A-2.9.1" class="pilcrow">¶</a></p>
+          <p id="appendix-A-2.9.1"><span class="contact-name">Lila Bailey</span><a href="#appendix-A-2.9.1" class="pilcrow">¶</a></p>
 </li>
         <li class="compact" id="appendix-A-2.10">
-          <p id="appendix-A-2.10.1"><span class="contact-name">Sebastian Posth</span><a href="#appendix-A-2.10.1" class="pilcrow">¶</a></p>
+          <p id="appendix-A-2.10.1"><span class="contact-name">Nate Hake</span><a href="#appendix-A-2.10.1" class="pilcrow">¶</a></p>
 </li>
         <li class="compact" id="appendix-A-2.11">
-          <p id="appendix-A-2.11.1"><span class="contact-name">Timid Robot Zehta</span><a href="#appendix-A-2.11.1" class="pilcrow">¶</a></p>
+          <p id="appendix-A-2.11.1"><span class="contact-name">Sebastian Posth</span><a href="#appendix-A-2.11.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="compact" id="appendix-A-2.12">
+          <p id="appendix-A-2.12.1"><span class="contact-name">Timid Robot Zehta</span><a href="#appendix-A-2.12.1" class="pilcrow">¶</a></p>
 </li>
       </ul>
 </section>
@@ -2042,6 +2047,7 @@ is subject to the security considerations in <span><a href="https://rfc-editor.o
 <a href="#section-4.1-1" class="auto internal xref">Section 4.1, Paragraph 1</a>; 
 <a href="#section-4.2-1" class="auto internal xref">Section 4.2, Paragraph 1</a>; 
 <a href="#section-4.2-3.1.1" class="auto internal xref">Section 4.2, Paragraph 3.1.1</a>; 
+<a href="#section-4.2-3.2.1" class="auto internal xref">Section 4.2, Paragraph 3.2.1</a>; 
 <a href="#section-4.3-1" class="auto internal xref">Section 4.3, Paragraph 1</a>; 
 <a href="#section-4.3-3.1.1" class="auto internal xref">Section 4.3, Paragraph 3.1.1</a>; 
 <a href="#section-4.3-3.2.1" class="auto internal xref">Section 4.3, Paragraph 3.2.1</a>; 
@@ -2120,7 +2126,8 @@ is subject to the security considerations in <span><a href="https://rfc-editor.o
                 <dd style="margin-left: 1.5em" id="appendix-B-2.4.2.1.1.2">
                   <p id="appendix-B-2.4.2.1.1.2.1">
                     <a href="#section-4.2-1" class="auto internal xref">Section 4.2, Paragraph 1</a>; 
-<strong><em><a href="#dfn-user-input" class="auto internal xref">Section 4.2, Paragraph 2</a></em></strong><a href="#appendix-B-2.4.2.1.1.2.1" class="pilcrow">¶</a></p>
+<strong><em><a href="#dfn-user-input" class="auto internal xref">Section 4.2, Paragraph 2</a></em></strong>; 
+<a href="#section-4.2-4" class="auto internal xref">Section 4.2, Paragraph 4</a><a href="#appendix-B-2.4.2.1.1.2.1" class="pilcrow">¶</a></p>
 </dd>
               <dd class="break"></dd>
 </dl>
