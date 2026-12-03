@@ -307,7 +307,7 @@ authentication or authorization that would not be available to the user.
     includes referencing assets, by URL or other means.
 
 This does not include any use that is included
-in the AI Training usage category ({{train-ai}}).
+in the AI Training category ({{train-ai}}).
 
 
 ## Search {#search}
