@@ -309,8 +309,27 @@ even if the model is capable of generative tasks.
 
 ## AI Use {#ai-use}
 
+*[user-chosen input]: #dfn-user-input
+
 Using an asset as input to a generative AI model,
-where the asset is not directly provided by the user.
+other than user-chosen input.
+
+<iref primary="true" item="user-chosen input"/>
+User-chosen input is any input to a generative AI model
+that a user directs the model to use, either:
+{: anchor="dfn-user-input"}
+
+1. an asset that the user provides directly to the model
+   (e.g., via file upload),
+
+2. an asset the model acquires by following
+   an unambiguous reference (such as a URL)
+   provided or selected by the user.
+
+This exclusion for user-chosen input
+is based on the user explicitly authorizing use.
+To that end, following a reference cannot use
+authentication or authorization that would not be available to the user.
 
 [^249]
 
@@ -320,7 +339,7 @@ where the asset is not directly provided by the user.
     includes referencing assets, by URL or other means.
 
 This does not include any use that is included
-in the AI Training usage category ({{train-ai}}).
+in the AI Training category ({{train-ai}}).
 
 
 ## Search {#search}
@@ -662,6 +681,7 @@ This document has no IANA actions.
 
 The following individuals made significant contributions to this document:
 
+* {{{Alissa Cooper}}}
 * {{{Cullen Miller}}}
 * {{{Erin Simon}}}
 * {{{Felix Reda}}}
