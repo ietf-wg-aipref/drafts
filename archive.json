@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-11-29T06:50:11.377804+00:00",
+  "timestamp": "2026-12-04T00:42:47.784200+00:00",
   "repo": "ietf-wg-aipref/drafts",
   "labels": [
     {
@@ -4551,7 +4551,7 @@
       ],
       "body": "Search currently mentions accessibility:\n\n> Displaying titles or excerpts from assets, changes to improve accessibility, such as translation, transcription, or text-to-speech, are included in this category.\n\nThis has the effect of allowing such uses in search applications when `search=y`, regardless of other values.\n\nAs discussed in the October interim (and raised previously), we do not address accessibility elsewhere:\n\n* Whether there should be an accommodation for accessibility in `train-ai` regardless of the value of `search`\n* Whether `ai-use` should also have an accommodation for such uses\n* What form the accommodation should take (global, term-specific, carve-out, other language)\n\nSee also [draft use cases](https://mailarchive.ietf.org/arch/msg/ai-control/ZmSunpKekekLfCJfCyF2Ujx-IBU).",
       "createdAt": "2026-11-05T05:48:34Z",
-      "updatedAt": "2026-11-12T20:15:37Z",
+      "updatedAt": "2026-12-02T07:15:01Z",
       "closedAt": null,
       "comments": [
         {
@@ -4567,6 +4567,13 @@
           "body": "I understand that the idea of having any kind of carve out for accessibility or other uses remains fraught, but in the interest of more use cases, here are some we are seeing being experimented with as part of the remediation and accessibility work we do with University, college and school partners to help serve their students with print disabilities:\n\n1. Remediating scanned books into accessible EPUB and DAISY* \n\nScenario: A library has scanned a book, but the automatically derived EPUB has problems. Paragraphs break at every page turn, the page numbers and running heads at the top of each page show up in the text and get read aloud, and there are no chapter headings to navigate by. An AI remediation pass reads the page images alongside the OCR text. It fixes those problems, adds the structure, and follows the DAISY Consortium's published guidance. Then a print-disabled patron borrows the corrected file.\n\nRisk: The AI is the remediation tool itself. If the publisher's opt-out signal is read as \"no AI processing of this work,\" the authorized entity can't make the accessible copy that US law and the Marrakesh Treaty lets it make without permission.\n\n*A DAISY file is an accessible format used by read-aloud devices.\n\n2. Image descriptions (alt text)\n\nScenario: Most images in digitized books have no description. AI writes draft descriptions, and a review platform shows each draft next to its image so people can check and correct it quickly and enjoyably. *Real example: the illustrator of an 1890s Pride and Prejudice hand-lettered the captions under its 101 plates, so the OCR read them as junk. An AI-assisted pass recovered them by matching each plate to the printed List of Illustrations as a base-level alt text that\u2019s ready to be improved by human addition.\n\nRisk: Describing an image is \"processing the content.\" A signal attached to the images or the book could stop the descriptions being made at all.\n\n3. Accessibility metadata, so patrons know before they borrow\n\nScenario: AI checks each file and writes standard accessibility metadata, such as whether it has text, navigation, page numbers or image descriptions. A blind patron can then tell from the catalog page whether a file will work with their screen reader.\n\nRisk: If analyzing a file is blocked, the metadata is missing. Patrons go back to a significantly more time-consuming process of borrowing files and opening them to find out which ones work.\n\n4. Quality checks across a whole collection\n\nScenario: AI tools check EPUB and DAISY files at scale against accessibility standards. They find problems before they reach the patron, and the fixes go back into how every future file is made.\n\nRisk: These accessibility checks have to read the full text of each work. A collection-wide opt-out would stop the checks across the whole collection.\n\n5. Synthetic narration for talking books\n\nScenario: A DAISY talking book pairs the text with audio, and for most books nobody will ever record a human narrator. A neural text-to-speech model, run privately on the library's own machines, narrates the book sentence by sentence and keeps the audio in sync with the text.\n\nWhen the narration is built into the file, the patron doesn't need good text-to-speech on their own device. They can listen on an inexpensive or older phone, a basic DAISY player, or a shared computer. They don't need a paid screen reader, a current operating system with high-quality voices, or a steady connection to a cloud voice service. They can download the book once and listen offline. Many languages have no good built-in voice on common devices, so narration made by the library is often the only listenable version a patron can get.\n\nRisk: Text-to-speech is generative AI. A \"no generative AI\" signal could be read as forbidding the narration, which is the whole point of the format. That cost falls hardest on the patrons with the least access to technology.\n\n6. Recognizing the structure of a page\n\nScenario: Layout-recognition models label the headings, page numbers, figures, tables and footnotes on each scanned page. That lets a screen-reader user jump between chapters and go to a printed page number, for example to keep up with \"turn to page 212\" in class.\n\nRisk: A ban on machine analysis of the scan takes away navigation, which sighted readers get by glancing at the page but that blind and low-vision readers need additional support to obtain.\n\n7. Training models that remediate better\n\nScenario: A library can bulk-analyze its collection to see how its accessibility code works across thousands of books. It can then train or fine-tune models to remediate specific kinds of book better, divided by genre or by language. A cookbook's recipes and ingredient lists, the line breaks of a poem, and the speaker names in a play each need different handling. A model that has learned from many examples of that kind of book gets them right more often. The resulting models exist only to make accessible copies.\n\nRisk: Training is the use opt-out signals most clearly target. A blanket \"no training\" signal would block narrow, purpose-built accessibility models along with general-purpose ones. Remediation would stay stuck at the quality of generic tools, and books in less-served genres and languages would be the hardest hit.\n\nFraming note: Every example here, training included, is done by or for an entity legally authorized to serve print-disabled people, and only to make accessible copies or otherwise support accessibility. ",
           "createdAt": "2026-11-12T20:15:37Z",
           "updatedAt": "2026-11-12T20:15:37Z"
+        },
+        {
+          "author": "Farzaneh-Unicode",
+          "authorAssociation": "NONE",
+          "body": "Thank you. \n\nIn light of the conversation we had during the AI pref meeting, during IETF 127, suggesting the language below be added to the Introduction\n\nThe vocabulary is intended to be used in jurisdictions..........In either case, expressing preferences is without prejudice to applicable laws, including the applicability of exceptions and limitations to copyright.  \n**Furthermore, preferences expressed using this vocabulary are not intended to limit changes to improve accessibility, such as translation, transcription, or text-to-speech.**\n",
+          "createdAt": "2026-12-02T07:15:01Z",
+          "updatedAt": "2026-12-02T07:15:01Z"
         }
       ]
     },
@@ -14951,13 +14958,13 @@
       "labels": [],
       "body": "This is just to sketch out a version of what Alissa just proposed on #254. It is primarily an editorial tweak to the proposed text there, so I am not suggesting that #249 would be closed by this yet.\n\nPutting this in place so that there is something more concrete for discussion.\n\nCloses #254.",
       "createdAt": "2026-11-11T04:26:13Z",
-      "updatedAt": "2026-11-28T12:20:46Z",
+      "updatedAt": "2026-12-03T00:27:35Z",
       "baseRepository": "ietf-wg-aipref/drafts",
       "baseRefName": "main",
       "baseRefOid": "63cd65c4a49d2f5c67bcee25d1057b21d999714a",
       "headRepository": "ietf-wg-aipref/drafts",
       "headRefName": "alissa-use",
-      "headRefOid": "383b3a3db45b968232d2921396df4929a5b6e18f",
+      "headRefOid": "ab9c479cbd001c9cc787c0900eead2770aab4a86",
       "closedAt": null,
       "mergedAt": null,
       "mergedBy": null,
@@ -15004,6 +15011,27 @@
           "body": "Another attempt at this, which tries to reflect the recent comments:\r\n\r\n> User-chosen input: An input to a generative AI model that the user directs the model to use. The model may obtain the input in one of two ways: (1) directly from the user (e.g., via file upload), or (2) by following an unambiguous reference (e.g., a URL) provided or selected by the user, where the user is authorized to access the asset to which the reference refers.",
           "createdAt": "2026-11-28T12:20:09Z",
           "updatedAt": "2026-11-28T12:20:46Z"
+        },
+        {
+          "author": "frmoretto",
+          "authorAssociation": "NONE",
+          "body": "Thanks, Martin. The access sentence after the list does what #249 needed: an ebook the reader owns can be brought in, a paywalled article the reader cannot open cannot. Speaking as a publisher, that sentence is what makes the exclusion usable, and I support merging this.\r\n\r\nOne point on item 2, \"provided or selected by the user\". With \"selected\" added, a reference the agent finds, for example a search result or a list it proposes, could count as user-chosen once the user picks it. I would read \"selected\" as the user picking that specific reference, not as accepting what the agent retrieved. If others read it the same way, the text could say so, for example: \"provided by the user, or selected by the user from among specific references\".",
+          "createdAt": "2026-12-02T06:18:46Z",
+          "updatedAt": "2026-12-02T06:18:46Z"
+        },
+        {
+          "author": "paul2keller",
+          "authorAssociation": "CONTRIBUTOR",
+          "body": "thanks @martinthomson I have one small editorial nit-pick. In the final sentence:\r\n\r\n> This does not include any use that is included in the AI Training usage category\r\n\r\ncan we remove the \"usage\". This may be confusing to some readers and I think the sentence works just as well without it (the corresponding sentence in section 4.3 also simply speaks of \"categories\").",
+          "createdAt": "2026-12-02T08:34:11Z",
+          "updatedAt": "2026-12-02T08:34:42Z"
+        },
+        {
+          "author": "Damien829",
+          "authorAssociation": "NONE",
+          "body": "Thanks, Martin. The access sentence makes the exclusion much easier to apply. Three comments from an implementer. I run a site that publishes AI Terms ([draft-ovalles-ai-terms](https://datatracker.ietf.org/doc/draft-ovalles-ai-terms/)), which maps its uses onto this vocabulary, and that answers AI agent requests with per-request prices.\n\n1. **\"provided or selected by the user\" (item 2).** I share @frmoretto's reading. If an agent proposes candidates, such as search results, and the user picks one, the system chose the set, so the user is not really directing the use. I'd suggest either dropping \"or selected\", or limiting it to a reference the user can identify before choosing it. Either way, the borderline cases are left to the new category.\n\n2. **Payment and the access sentence.** Some sites now charge per request, for example HTTP 402 with a per-page price. When an agent pays that price on the user's behalf, is that \"authorization that would not be available to the user\"? I'd read it as available, because the user could pay the same price. A short note saying so would remove an ambiguity implementers will hit.\n\n3. **Filling the exclusion.** On the hoped-for new category: AI Terms already splits AI Use into \"answer\" (input to a model answering a question a person asks) and \"agent\" (an autonomous agent using content to complete a task). Sites in our deployment wanted to treat those two differently. If it helps the WG, I'm happy to write that up as a concrete proposal for the category, with the mapping and the cases above.\n",
+          "createdAt": "2026-12-02T17:27:00Z",
+          "updatedAt": "2026-12-02T17:27:00Z"
         }
       ],
       "reviews": [
@@ -15050,6 +15078,26 @@
               "body": "```suggestion\n2. an asset that the user provides the model with an unambiguous reference to\n   (such as using a URL), or\n```\n\nIn the spirit of making progress on a clearer definition.  Though Ekr had some useful input on the \"directly provided\" in that we use a \"For the avoidance of doubt, 'directly provided' includes the following:\" instead.",
               "createdAt": "2026-11-19T20:21:02Z",
               "updatedAt": "2026-11-19T20:21:03Z"
+            }
+          ]
+        },
+        {
+          "id": "PRR_kwDOOWk1-s8AAAABb0GCKQ",
+          "commit": {
+            "abbreviatedOid": "4bfa929"
+          },
+          "author": "martinthomson",
+          "authorAssociation": "CONTRIBUTOR",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-12-03T00:27:12Z",
+          "updatedAt": "2026-12-03T00:27:12Z",
+          "comments": [
+            {
+              "originalPosition": 1,
+              "body": "```suggestion\nin the AI Training category ({{train-ai}}).\n```\n\nFollowing @paul2keller's suggestion.",
+              "createdAt": "2026-12-03T00:27:12Z",
+              "updatedAt": "2026-12-03T00:27:12Z"
             }
           ]
         }
