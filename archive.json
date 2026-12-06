@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-04T00:42:47.784200+00:00",
+  "timestamp": "2026-12-06T06:55:04.025369+00:00",
   "repo": "ietf-wg-aipref/drafts",
   "labels": [
     {
@@ -4592,6 +4592,24 @@
       "body": "### Confirmation\n\n- [x] I have reviewed our [existing issues](https://github.com/ietf-wg-aipref/drafts/issues?q=state%3Aopen) and this issue is not present there.\n- [x] I have read and understand the [IETF NOTE WELL](https://www.ietf.org/about/note-well/).\n\n### Issue Description\n\nA publisher who writes a usage group to protect a few paths ends up expressing a positive preference for every other path. Disclosure: I publish books.\n\nWhere: the rules for the \"usage\" namespace that PR #260 adds to draft-ietf-aipref-attach (\"Allowed and disallowed\": an allowed path has a positive preference), and Section 4.2 of draft-kelley-aipref-training-preference-signal-01. The first version of that draft treated this case as no preference; -01 and PR #260 follow RFC 9309 instead.\n\nExample:\n\n```\nUser-Agent: __usage_ai-training\nDisallow: /books/\n```\n\nUnder RFC 9309 a path that matches no rule is allowed, so /blog/ and every other path now say yes to training, although the publisher wrote one line meant as a no.\n\nThe point was also raised in the session chat at IETF 127.\n\n### Proposed Resolution\n\nInside a group that matches a usage label, use three states: a path matched by Allow is positive, a path matched by Disallow is negative, a path matched by no rule has no preference. This is the principle PR #260 already applies to wildcard fallback: nobody should express a positive preference by accident.\n\nIf the WG prefers to stay with RFC 9309 behaviour, so that parsers remain aligned with what they already do, the draft should tell authors plainly that a usage group turns every path it doesn't list into a yes.",
       "createdAt": "2026-11-23T06:19:47Z",
       "updatedAt": "2026-11-23T06:19:47Z",
+      "closedAt": null,
+      "comments": []
+    },
+    {
+      "number": 264,
+      "id": "I_kwDOOWk1-s8AAAABlJJleQ",
+      "title": "Generative categories should be named appropriately",
+      "url": "https://github.com/ietf-wg-aipref/drafts/issues/264",
+      "state": "OPEN",
+      "author": "TimidRobot",
+      "authorAssociation": "CONTRIBUTOR",
+      "assignees": [],
+      "labels": [
+        "triage"
+      ],
+      "body": "### Confirmation\n\n- [x] I have reviewed our [existing issues](https://github.com/ietf-wg-aipref/drafts/issues?q=state%3Aopen) and this issue is not present there.\n- [x] I have read and understand the [IETF NOTE WELL](https://www.ietf.org/about/note-well/).\n\n### Issue Description\n\nRegarding version 08 of [A Vocabulary For Expressing AI Usage Preferences](https://datatracker.ietf.org/doc/html/draft-ietf-aipref-attach), the \"AI Training\" and \"AI Use\" categories should have \"Generative\" in their name to reflect their scope.\n\nI understand that many in the working group view non-generative AI training and use categories (aka \"Classification AI Training\" and \"Classification AI Use\") to be harmful or undesirable. However, I think there is a substantial difference in discouraging the use of a preference and preventing the use of a preference. Even if there is broad agreement that non-generative AI categories are so unwanted that the initial vocabulary won't include them, the namespace shouldn't be used to prevent their definition (to to make their definition unnecessarily unwieldy).\n\n\n### Proposed Resolution\n\n1. \u00a74.1: \"AI Training\" should be \"Generative AI Training\"\n1. \u00a74.2: \"AI Use\" should be \"Generative AI Use\"\n3. \u00a76.1. Usage Category Labels:\n   1. `train-ai` should be `gen-ai-train` or similar\n   2. `ai-use` should be `gen-ai-use` or similar",
+      "createdAt": "2026-12-04T07:57:57Z",
+      "updatedAt": "2026-12-04T07:59:28Z",
       "closedAt": null,
       "comments": []
     }
