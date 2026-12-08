@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-06T06:55:04.025369+00:00",
+  "timestamp": "2026-12-08T10:35:01.326540+00:00",
   "repo": "ietf-wg-aipref/drafts",
   "labels": [
     {
@@ -4551,7 +4551,7 @@
       ],
       "body": "Search currently mentions accessibility:\n\n> Displaying titles or excerpts from assets, changes to improve accessibility, such as translation, transcription, or text-to-speech, are included in this category.\n\nThis has the effect of allowing such uses in search applications when `search=y`, regardless of other values.\n\nAs discussed in the October interim (and raised previously), we do not address accessibility elsewhere:\n\n* Whether there should be an accommodation for accessibility in `train-ai` regardless of the value of `search`\n* Whether `ai-use` should also have an accommodation for such uses\n* What form the accommodation should take (global, term-specific, carve-out, other language)\n\nSee also [draft use cases](https://mailarchive.ietf.org/arch/msg/ai-control/ZmSunpKekekLfCJfCyF2Ujx-IBU).",
       "createdAt": "2026-11-05T05:48:34Z",
-      "updatedAt": "2026-12-02T07:15:01Z",
+      "updatedAt": "2026-12-07T17:45:49Z",
       "closedAt": null,
       "comments": [
         {
@@ -4574,6 +4574,13 @@
           "body": "Thank you. \n\nIn light of the conversation we had during the AI pref meeting, during IETF 127, suggesting the language below be added to the Introduction\n\nThe vocabulary is intended to be used in jurisdictions..........In either case, expressing preferences is without prejudice to applicable laws, including the applicability of exceptions and limitations to copyright.  \n**Furthermore, preferences expressed using this vocabulary are not intended to limit changes to improve accessibility, such as translation, transcription, or text-to-speech.**\n",
           "createdAt": "2026-12-02T07:15:01Z",
           "updatedAt": "2026-12-02T07:15:01Z"
+        },
+        {
+          "author": "lolaodelola",
+          "authorAssociation": "NONE",
+          "body": ">Furthermore, preferences expressed using this vocabulary are not intended to limit changes to improve accessibility, such as translation, transcription, or text-to-speech.\n\nI don't think this is a strong enough statement and could have the undesired effect of implementers ignoring this or going to far in one direction, I think we can take a stronger stance without moving into legal definitions and compliance. \n\nIn the [Vocabulary Use Cases](https://github.com/ietf-wg-aipref/drafts/wiki/Vocabulary-Use-Cases) document, one of the cases under \"Use\" is:\n>Prefer that a web site not be used as input to a model **unless it for public interest (accessibility, archiving, research, etc.)**\n\nEach vocabulary has an accessibility use that isn't being considered (barring search), and as the doc mentions a site may desire that their work be used for public interest AI but not for other uses, even in each vocab category. `ai-train` should get the same consideration if we take @lila-i-b's use cases.\n\nI think having stronger language for public interest use is necessary e.g.\n>Furthermore, preferences expressed using this vocabulary SHOULD NOT limit uses for public interest such as improving accessibility, archiving, public interest research.\n\nThis potentially opens us up to defining these areas but I would leave to legislation.",
+          "createdAt": "2026-12-07T17:45:49Z",
+          "updatedAt": "2026-12-07T17:45:49Z"
         }
       ]
     },
