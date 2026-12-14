@@ -5,8 +5,8 @@
 AI Preferences                                                 P. Keller
 Internet-Draft                                               Open Future
 Intended status: Standards Track                         M. Thomson, Ed.
-Expires: 23 May 2027                                             Mozilla
-                                                        19 November 2026
+Expires: 17 June 2027                                            Mozilla
+                                                        14 December 2026
 
 
             A Vocabulary For Expressing AI Usage Preferences
@@ -59,7 +59,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 23 May 2027.
+   This Internet-Draft will expire on 17 June 2027.
 
 Copyright Notice
 
@@ -311,8 +311,22 @@ Table of Contents
 
 4.2.  AI Use
 
-   Using an asset as input to a generative AI model, where the asset is
-   not directly provided by the user.
+   Using an asset as input to a generative AI model, other than
+   user-chosen input.
+
+   User-chosen input is an asset that is input to a generative AI model
+   where a user directs the model to use the asset, either by:
+
+   1.  providing the asset directly to the model (e.g., via file
+       upload),
+
+   2.  providing or selecting the asset using an unambiguous reference
+       (such as a URL).
+
+   This exclusion for user-chosen input is based on the user explicitly
+   authorizing use.  To that end, following a reference cannot use
+   authentication or authorization that would not be available to the
+   user.
 
 
    // NOTE: Issue 249 (https://github.com/ietf-wg-aipref/drafts/
@@ -320,7 +334,7 @@ Table of Contents
    // referencing assets, by URL or other means.
 
    This does not include any use that is included in the AI Training
-   usage category (Section 4.1).
+   category (Section 4.1).
 
 4.3.  Search
 
@@ -635,7 +649,7 @@ Table of Contents
 
    [ATTACH]   Illyes, G. and M. Thomson, Ed., "A Vocabulary For
               Expressing AI Usage Preferences", Work in Progress,
-              Internet-Draft, draft-ietf-aipref-attach, 19 November
+              Internet-Draft, draft-ietf-aipref-attach, 14 December
               2026, <https://datatracker.ietf.org/doc/html/draft-ietf-
               aipref-attach>.
 
@@ -653,6 +667,7 @@ Acknowledgments
    The following individuals made significant contributions to this
    document:
 
+   *  Alissa Cooper
    *  Cullen Miller
    *  Erin Simon
    *  Felix Reda
@@ -667,7 +682,7 @@ Acknowledgments
 
 Index
 
-   A D G
+   A D G U
 
       A
 
@@ -675,9 +690,10 @@ Index
             Paragraph 3; Section 3, Paragraph 7; Section 3.1, Paragraph
             2; Section 3.1, Paragraph 3; Section 3.1, Paragraph 5;
             Section 3.4, Paragraph 2; Section 4.1, Paragraph 1;
-            Section 4.2, Paragraph 1; Section 4.3, Paragraph 1;
-            Section 4.3, Paragraph 3.1.1; Section 4.3, Paragraph 3.2.1;
-            Section 5.2, Paragraph 3
+            Section 4.2, Paragraph 1; Section 4.2, Paragraph 2;
+            Section 4.2, Paragraph 3.1.1; Section 4.2, Paragraph 3.2.1;
+            Section 4.3, Paragraph 1; Section 4.3, Paragraph 3.1.1;
+            Section 4.3, Paragraph 3.2.1; Section 5.2, Paragraph 3
          assets  Section Abstract, Paragraph 1; Section 1, Paragraph 1;
             Section 1, Paragraph 4; Section 3, Paragraph 2; Section 3.1,
             Paragraph 1; Section 3.1, Paragraph 7; Section 3.3,
@@ -697,7 +713,12 @@ Index
       G
 
          generative AI model  *_Section 2_*; Section 4.1, Paragraph 1;
-            Section 4.2, Paragraph 1
+            Section 4.2, Paragraph 1; Section 4.2, Paragraph 2
+
+      U
+
+         user-chosen input  Section 4.2, Paragraph 1; *_Section 4.2,
+            Paragraph 2_*; Section 4.2, Paragraph 4
 
 Authors' Addresses
 
