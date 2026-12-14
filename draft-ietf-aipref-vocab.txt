@@ -151,12 +151,12 @@ Table of Contents
    Declaring party:
       The entity that expresses a preference with regards to an asset.
    Generative AI model:
-      An AI model that is used to generate synthetic content in one or
-      more modalities.  Alternatively, an AI model that is made
-      available for use to generate synthetic content in one or more
-      modalities.  This definition does not include a model that is
-      used, or made available for use, for classification, ranking, or
-      scoring, even where the model generates rationale for its output.
+      An AI model that is used to generate content in one or more
+      modalities.  Alternatively, an AI model that is made available for
+      use to generate content in one or more modalities.  This
+      definition does not include a model that is used, or made
+      available for use, for classification, ranking, or scoring, even
+      where the model generates rationale for its output.
 
 3.  Statements of Preference
 
