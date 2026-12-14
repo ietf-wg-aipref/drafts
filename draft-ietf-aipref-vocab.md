@@ -100,21 +100,32 @@ Other means of association might be defined separately in the future.
 *[asset]: #dfn-asset
 *[assets]: #dfn-asset
 *[declaring party]: #dfn-decl-party
+*[declaring parties]: #dfn-decl-party
 *[generative AI model]: #dfn-genai
 
 This document uses the following terms:
 
-{: newline="true" spacing="compact"}
-Asset:
-: A digital file or stream of data, usually with associated metadata.
-  {: anchor="dfn-asset"}
+<dl newline="true" spacing="compact">
 
+<dt anchor="dfn-asset"><iref primary="true" item="asset"/>
+  Asset:
+</dt>
+<dd>
+  A digital file or stream of data, usually with associated metadata.
+</dd>
+
+<dt anchor="dfn-decl-party"><iref primary="true" item="declaring party"/>
 Declaring party:
-: The entity that expresses a preference with regards to an Asset.
-  {: anchor="dfn-decl-party"}
+</dt>
+<dd markdown="1">
+  The entity that expresses a preference with regards to an asset.
+</dd>
 
-Generative AI model:
-: An AI model that is used
+<dt anchor="dfn-genai"><iref primary="true" item="generative AI model"/>
+  Generative AI model:
+</dt>
+<dd>
+  An AI model that is used
   to generate synthetic content
   in one or more modalities.
   Alternatively, an AI model that is made available for use
@@ -125,7 +136,9 @@ Generative AI model:
   for classification, ranking, or scoring,
   even where the model generates rationale
   for its output.
-  {: anchor="dfn-genai"}
+</dd>
+
+</dl>
 
 
 # Statements of Preference {#model}
@@ -233,12 +246,6 @@ scope of this specification.
 
 ## Communicating Preferences with Trained Models
 
-[^245]
-
-[^245]:
-    NOTE: [Issue 245](https://github.com/ietf-wg-aipref/drafts/issues/245)
-    is open to track whether this section is included or not.
-
 Compliance with preferences regarding the use of assets
 in training of AI models
 also includes conveying the preferences
@@ -249,6 +256,31 @@ This requirement can be met by providing information
 on the full range of preferences that were associated with assets
 that were included in the training inputs
 or by indicating what sorts of uses are consistent with those preferences.
+
+
+## Acquisition of Assets and Preferences {#acquisition-and-use}
+
+Usage preferences do not apply
+to how assets are obtained.
+They only apply to how those assets are subsequently used;
+see {{applicability}}.
+
+An entity might be constrained in its ability to acquire an asset,
+through mechanisms like the `Disallow` rules in "robots.txt" {{?ROBOTS=RFC9309}}.
+Such mechanisms are independent of the ability of a declaring party
+to state their preferences about the use of assets.
+
+Where acquisition and use of assets occur at different times
+by different parties,
+or in different parts of systems,
+retaining any usage preferences associated with those assets
+ensures that they are available to inform decisions about use.
+
+Retaining preferences with assets that are altered
+into an alternative format prior to their use,
+including the creation of embeddings, other simplified forms, or excerpts,
+also ensures that preferences are available to inform decisions about use.
+
 
 # Vocabulary Definition {#vocab}
 
