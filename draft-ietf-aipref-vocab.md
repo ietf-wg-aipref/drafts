@@ -283,16 +283,15 @@ Using an asset as input to a generative AI model,
 other than user-chosen input.
 
 <iref primary="true" item="user-chosen input"/>
-User-chosen input is any input to a generative AI model
-that a user directs the model to use, either:
+User-chosen input is an asset that is input to a generative AI model
+where a user directs the model to use the asset, either by:
 {: anchor="dfn-user-input"}
 
-1. an asset that the user provides directly to the model
+1. providing the asset directly to the model
    (e.g., via file upload),
 
-2. an asset the model acquires by following
-   an unambiguous reference (such as a URL)
-   provided or selected by the user.
+2. providing or selecting the asset using
+   an unambiguous reference (such as a URL).
 
 This exclusion for user-chosen input
 is based on the user explicitly authorizing use.
