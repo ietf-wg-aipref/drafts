@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-08T10:35:01.326540+00:00",
+  "timestamp": "2026-12-15T19:11:29.678267+00:00",
   "repo": "ietf-wg-aipref/drafts",
   "labels": [
     {
@@ -4196,7 +4196,7 @@
       "id": "I_kwDOOWk1-s8AAAABMuSAgg",
       "title": "Use of \"synthetic\" in AI definitions",
       "url": "https://github.com/ietf-wg-aipref/drafts/issues/217",
-      "state": "OPEN",
+      "state": "CLOSED",
       "author": "martinthomson",
       "authorAssociation": "CONTRIBUTOR",
       "assignees": [
@@ -4209,8 +4209,8 @@
       ],
       "body": "### Confirmation\n\n- [x] I have reviewed our [existing issues](https://github.com/ietf-wg-aipref/drafts/issues?q=state%3Aopen) and this issue is not present there.\n- [x] I have read and understand the [IETF NOTE WELL](https://www.ietf.org/about/note-well/).\n\n### Issue Description\n\nBoth @lrosenthol and @chrisn identified the word \"synthetic\" as being somewhat objectionable in the following definition of AI Training (from #211):\n\n> Using an asset to modify the learned parameters of an AI model that is used to generate **synthetic** content in one or more modalities.\n\n(Emphasis mine.)\n\nThis phrasing, \"an AI model that is used to generate (synthetic) content in one or more modalities\" is likely to be part of other vocabulary definitions we build.  So, while my sense is that the objection is not very strong, it is worth getting this right.\n\n---\n\nFor reference, a dictionary defines \"synthetic\" (adj.) as:\n\n1. Relating to, involving, or of the nature of synthesis.\n2. Produced by synthesis, especially not of natural origin.\n3. Prepared or made artificially.\n\n### Proposed Resolution\n\nNo concrete recommendation from me; I just want a resolution.\n\nArguments in favor of removal presented thus far are centered on the view that the word is redundant or immaterial. @chrisn suggests that using the word leaves another place where meaning and interpretation are open to debate.\n\nFrom my reading of the definitions above, an AI model inarguably produces synthetic content, likely following definition 3. The origin of any AI output is always artificial, unless it is reduced to a copy of material from a single natural source.  That's not a useful thing.  Once multiple sources are copied, that is synthesis.\n\nSo I don't think that the meaning can be ambiguous in any way.  However, the question of redundancy remains.\n\nEven if it is redundant, the arguments in favor of retaining \"synthetic\" seem to reduce to a belief that it is an important emphasis.",
       "createdAt": "2026-08-14T05:59:19Z",
-      "updatedAt": "2026-11-14T16:28:47Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-14T09:28:11Z",
+      "closedAt": "2026-12-14T09:28:11Z",
       "comments": [
         {
           "author": "mnot",
@@ -4221,7 +4221,7 @@
         },
         {
           "author": "achimschloss",
-          "authorAssociation": "NONE",
+          "authorAssociation": "CONTRIBUTOR",
           "body": "+1 to dropping",
           "createdAt": "2026-11-14T16:28:47Z",
           "updatedAt": "2026-11-14T16:28:47Z"
@@ -4616,9 +4616,17 @@
       ],
       "body": "### Confirmation\n\n- [x] I have reviewed our [existing issues](https://github.com/ietf-wg-aipref/drafts/issues?q=state%3Aopen) and this issue is not present there.\n- [x] I have read and understand the [IETF NOTE WELL](https://www.ietf.org/about/note-well/).\n\n### Issue Description\n\nRegarding version 08 of [A Vocabulary For Expressing AI Usage Preferences](https://datatracker.ietf.org/doc/html/draft-ietf-aipref-attach), the \"AI Training\" and \"AI Use\" categories should have \"Generative\" in their name to reflect their scope.\n\nI understand that many in the working group view non-generative AI training and use categories (aka \"Classification AI Training\" and \"Classification AI Use\") to be harmful or undesirable. However, I think there is a substantial difference in discouraging the use of a preference and preventing the use of a preference. Even if there is broad agreement that non-generative AI categories are so unwanted that the initial vocabulary won't include them, the namespace shouldn't be used to prevent their definition (to to make their definition unnecessarily unwieldy).\n\n\n### Proposed Resolution\n\n1. \u00a74.1: \"AI Training\" should be \"Generative AI Training\"\n1. \u00a74.2: \"AI Use\" should be \"Generative AI Use\"\n3. \u00a76.1. Usage Category Labels:\n   1. `train-ai` should be `gen-ai-train` or similar\n   2. `ai-use` should be `gen-ai-use` or similar",
       "createdAt": "2026-12-04T07:57:57Z",
-      "updatedAt": "2026-12-04T07:59:28Z",
+      "updatedAt": "2026-12-14T09:42:33Z",
       "closedAt": null,
-      "comments": []
+      "comments": [
+        {
+          "author": "martinthomson",
+          "authorAssociation": "CONTRIBUTOR",
+          "body": "I'm OK with changing section titles, but I think that these are clear enough without a `gen-` qualifier on the wire.  No one ever thinks of AI meaning non-generative applications of ML any more.  \"Generative\" is just a tool for us to avoid hitting those other uses with preferences.",
+          "createdAt": "2026-12-14T09:42:33Z",
+          "updatedAt": "2026-12-14T09:42:33Z"
+        }
+      ]
     }
   ],
   "pulls": [
@@ -14721,21 +14729,21 @@
       "id": "PR_kwDOOWk1-s8AAAABI6B0dw",
       "title": "Revise ai-use definition",
       "url": "https://github.com/ietf-wg-aipref/drafts/pull/254",
-      "state": "OPEN",
+      "state": "CLOSED",
       "author": "chrisn",
       "authorAssociation": "CONTRIBUTOR",
       "assignees": [],
       "labels": [],
       "body": "An attempt at resolving #249.\r\n\r\nIn discussion with @kelleyk, we agreed that the scope should be limited to content that's retrieved by the AI system, e.g., via a RAG index or tool call, and not for individual assets being provided by the user to the AI system. The intent is to include:\r\n- The user provides a description (e.g., the Google homepage as in the #249 example) that the AI system resolves to a URL\r\n- The user provides a description that potentially resolves to multiple assets (e.g., \"Wikipedia pages describing the countries of Europe\")\r\n\r\nand to exclude:\r\n- The user provides the asset directly to the AI system (e.g., through file upload)\r\n- The user provides a URL to an asset that the AI system fetches\r\n- The AI system offers to the user to include a specific asset (a URL) as possible input, as part of the user's conversation with the AI system, and the user confirms providing that link as input (either by clicking the link or responding affirmatively in the conversation)\r\n",
       "createdAt": "2026-10-16T18:32:52Z",
-      "updatedAt": "2026-11-18T16:05:32Z",
+      "updatedAt": "2026-12-14T09:26:51Z",
       "baseRepository": "ietf-wg-aipref/drafts",
       "baseRefName": "main",
       "baseRefOid": "63cd65c4a49d2f5c67bcee25d1057b21d999714a",
       "headRepository": "chrisn/ietf-wg-aipref-drafts",
       "headRefName": "chrisn-ai-use",
       "headRefOid": "1b7236ec2c033cbe0288673ea4ba719496d7f700",
-      "closedAt": null,
+      "closedAt": "2026-12-14T09:26:51Z",
       "mergedAt": null,
       "mergedBy": null,
       "mergeCommit": null,
@@ -14854,7 +14862,7 @@
         },
         {
           "author": "achimschloss",
-          "authorAssociation": "NONE",
+          "authorAssociation": "CONTRIBUTOR",
           "body": "I agree with @chrisn, @BradSilver99 and @natehake that the user-directed exception leaves a substantial gap in what publishers can express preferences about, unless it is paired with a separate preference covering those uses - or a more general AI-use preference covering all model input, as discussed by @natehake. \r\n\r\nWhether a preference should be followed in a particular situation is a separate question, already addressed by \u00a73.2; excluding the use without a corresponding preference category from the vocabulary prevents the publisher from expressing that preference in the first place. I agree with @BradSilver99 that narrowing preference coverage to address concerns about DRM conflates expressing a preference with deciding whether it should be followed.\r\n\r\n1.  My understanding of the London discussion was about splitting user-provided and system-selected inputs into separate preference categories, not creating a larger exemption (adding url exemptions and user confirmation) with no preference coverage.  The exemption could leave use outside the ai-use preference where content could be fetched, cached or indexed and a user later supplies or confirms URLs identifying that content. The system would then use the previously acquired content in response to that request, potentially treating it as exempt. This connects to @coopdanger\u2019s loophole concern. I don\u2019t see how to close that gap without removing the exception or having a corresponding preference cover those cases. \r\n\r\n2.  The lines that it tries to draw between a general user ask for which an AI system selects the best fitting input to generate a result and a user specifying assets/content are getting less and less meaningful with the development of agentic capabilities / products and generally delegation of authority to ai systems. As agents increasingly combine browsing, source selection and task execution, consumers can receive the resulting output without visiting the original sources. The underlying retrieval and use can remain the same while a small change in the interface determines whether the publisher\u2019s preference applies. A scenario - A user might ask his agentic system to get the latest on topic XYZ and be continuously updated on a daily, weekly basis. The agent curates a list of sources, asks to create a task/agent for that (maybe briefly mentioning the sources) and from there on the user gets his personal real time update on XYZ. This seems to be the very definition of substitutive use of content, which one could argue falls into this exemption. \r\n\r\nExtending on this, what if pre-packaged agent-plugins and skills appear that are simply installed and only mention the sources in detailed plugin description? What if Apps with agentic capabilities pre-curate sources for users? I don\u2019t think we can fix this by describing all current and potential future interaction patterns as technology develops at a rapid pace.",
           "createdAt": "2026-11-14T16:09:08Z",
           "updatedAt": "2026-11-14T16:09:08Z"
@@ -14868,7 +14876,7 @@
         },
         {
           "author": "achimschloss",
-          "authorAssociation": "NONE",
+          "authorAssociation": "CONTRIBUTOR",
           "body": "@BradSilver99 \r\n> An adjacent question - are URLs assets for which a preference could attach? If a user pasted that into a model as a query and the model sent a user-agent to crawl the site, wouldn't the preference sit at the site, and not the URL?\r\n\r\nCorrect - depending on how the AI system obtains the asset\r\n\r\n1. Applicable preferences could be obtained from the origin\u2019s robots.txt, fetched ad-hoc or cached\r\n2. If the asset is retrieved through an intermediary, the expectation is that preferences discovered during acquisition would be retained and passed along with it. (#193)\r\n3. A crawler, delegated browser or embedded browser could receive preferences through the HTTP Content-Usage response header while obtaining the asset ",
           "createdAt": "2026-11-18T16:05:31Z",
           "updatedAt": "2026-11-18T16:05:31Z"
@@ -14888,7 +14896,7 @@
       "labels": [],
       "body": "Closes #163.\r\n\r\nSee the discussion on #163.  No term here is perfect, but this one seems to be the most robust of those we've identified.  (More on this below.)\r\n\r\nI've held off on implementing this change, in the interests of keeping terminology stable while other parts of the work are still under active discussion, but I think we've matured most of those discussions to the point where this would be good to get done.\r\n\r\nThis boils down to a very simple search and replace for the word \"asset\", which we've used fairly consistently.\r\n\r\nWhere this gets interesting is in the attachment draft, which has to contend with HTTP terminology around \"content\" and \"resource\" (candidate alternatives that we rejected).  Correctness of that draft requires that those terms are used when referring to HTTP concepts, but the use of \"asset\" there was less consistent when it came to referring to the subject of a preference.  That required a little bit more care.\r\n\r\nIn terms of drawbacks:\r\n\r\n* \"asset\" is widely used in creative work, but it also (unnecessarily) implies ownership; we've had repeated problems in communicating the distinction between preferences and copyright law that this might make harder to explain\r\n\r\n* \"content\" is sometimes seen as a perjorative term for art, as it carries negative connotations that can imply low-quality junk; it is seen as being too general as well, potentially referring to the information that a file contains rather than the file itself; finally, it collides with the HTTP concept, which is a fairly good match, but an imperfect match would create confusion\r\n\r\n* \"resource\" carries connotations of a substance that exists to be exploited, which might be derogatory in the same way as \"content\"; it also refers to an HTTP concept\r\n\r\n* \"item\" and \"entity\" seem overly generic, such that they could refer to art, a person, or an organization equally; either would need further qualification\r\n\r\n* compound terms are possible.\r\n\r\nTo be clear, \"artifact\" isn't perfect either - it can refer to a glitch - but no major problems have been identified.  Hence this change.",
       "createdAt": "2026-10-20T03:39:58Z",
-      "updatedAt": "2026-10-22T03:39:59Z",
+      "updatedAt": "2026-12-14T10:17:32Z",
       "baseRepository": "ietf-wg-aipref/drafts",
       "baseRefName": "main",
       "baseRefOid": "63cd65c4a49d2f5c67bcee25d1057b21d999714a",
@@ -14899,7 +14907,15 @@
       "mergedAt": null,
       "mergedBy": null,
       "mergeCommit": null,
-      "comments": [],
+      "comments": [
+        {
+          "author": "paul2keller",
+          "authorAssociation": "CONTRIBUTOR",
+          "body": "@martinthomson and I discussed this and agreed to hold it for now. The change does not alter the scope of any usage category, but with substantive discussions still referring to the current text (e.g. #249, #257), we'd rather not change terminology while those are open.",
+          "createdAt": "2026-12-14T10:17:32Z",
+          "updatedAt": "2026-12-14T10:17:32Z"
+        }
+      ],
       "reviews": [
         {
           "id": "PRR_kwDOOWk1-s8AAAABTh7vHw",
@@ -14928,24 +14944,26 @@
       "id": "PR_kwDOOWk1-s8AAAABJ4UMTQ",
       "title": "Remove \"synthetic\" from gen-AI definition",
       "url": "https://github.com/ietf-wg-aipref/drafts/pull/256",
-      "state": "OPEN",
+      "state": "MERGED",
       "author": "martinthomson",
       "authorAssociation": "CONTRIBUTOR",
       "assignees": [],
       "labels": [],
       "body": "There are several views on this one, but it doesn't seem to have enough support for retaining it.\n\nCloses #217.",
       "createdAt": "2026-10-21T20:35:46Z",
-      "updatedAt": "2026-11-19T23:33:00Z",
+      "updatedAt": "2026-12-14T09:28:12Z",
       "baseRepository": "ietf-wg-aipref/drafts",
       "baseRefName": "main",
-      "baseRefOid": "63cd65c4a49d2f5c67bcee25d1057b21d999714a",
+      "baseRefOid": "4f262e965ec01cc88edebc90cb3f6c7e6e4b1c1c",
       "headRepository": "ietf-wg-aipref/drafts",
       "headRefName": "non-synthetic",
-      "headRefOid": "d30d6c713eefc025d486f91266eb4634d7059beb",
-      "closedAt": null,
-      "mergedAt": null,
-      "mergedBy": null,
-      "mergeCommit": null,
+      "headRefOid": "5b607946c51c832466a72a627adabc35ad344503",
+      "closedAt": "2026-12-14T09:28:10Z",
+      "mergedAt": "2026-12-14T09:28:10Z",
+      "mergedBy": "martinthomson",
+      "mergeCommit": {
+        "oid": "d258de4283e4588990a9a7a59aba775ce2279f3b"
+      },
       "comments": [
         {
           "author": "bquinn",
@@ -14976,24 +14994,26 @@
       "id": "PR_kwDOOWk1-s8AAAABOSaoqQ",
       "title": "Use Alissa's proposed AI Use definition",
       "url": "https://github.com/ietf-wg-aipref/drafts/pull/258",
-      "state": "OPEN",
+      "state": "MERGED",
       "author": "martinthomson",
       "authorAssociation": "CONTRIBUTOR",
       "assignees": [],
       "labels": [],
       "body": "This is just to sketch out a version of what Alissa just proposed on #254. It is primarily an editorial tweak to the proposed text there, so I am not suggesting that #249 would be closed by this yet.\n\nPutting this in place so that there is something more concrete for discussion.\n\nCloses #254.",
       "createdAt": "2026-11-11T04:26:13Z",
-      "updatedAt": "2026-12-03T00:27:35Z",
+      "updatedAt": "2026-12-14T09:26:52Z",
       "baseRepository": "ietf-wg-aipref/drafts",
       "baseRefName": "main",
-      "baseRefOid": "63cd65c4a49d2f5c67bcee25d1057b21d999714a",
+      "baseRefOid": "dabaa957eb6eeb3cd52744f8a21d5faa53fef9ba",
       "headRepository": "ietf-wg-aipref/drafts",
       "headRefName": "alissa-use",
-      "headRefOid": "ab9c479cbd001c9cc787c0900eead2770aab4a86",
-      "closedAt": null,
-      "mergedAt": null,
-      "mergedBy": null,
-      "mergeCommit": null,
+      "headRefOid": "75b7e822115b41b2f54ade26fe3d068d98206741",
+      "closedAt": "2026-12-14T09:26:49Z",
+      "mergedAt": "2026-12-14T09:26:49Z",
+      "mergedBy": "martinthomson",
+      "mergeCommit": {
+        "oid": "4f262e965ec01cc88edebc90cb3f6c7e6e4b1c1c"
+      },
       "comments": [
         {
           "author": "martinthomson",
@@ -15125,6 +15145,38 @@
               "updatedAt": "2026-12-03T00:27:12Z"
             }
           ]
+        },
+        {
+          "id": "PRR_kwDOOWk1-s8AAAABeScEoQ",
+          "commit": {
+            "abbreviatedOid": "ab9c479"
+          },
+          "author": "martinthomson",
+          "authorAssociation": "CONTRIBUTOR",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-12-14T09:16:39Z",
+          "updatedAt": "2026-12-14T09:24:34Z",
+          "comments": [
+            {
+              "originalPosition": 13,
+              "body": "```suggestion\nUser-chosen input is an asset that is input to a generative AI model\nwhere a user directs the model to use the asset, either by:\n```",
+              "createdAt": "2026-12-14T09:16:39Z",
+              "updatedAt": "2026-12-14T09:24:34Z"
+            },
+            {
+              "originalPosition": 17,
+              "body": "```suggestion\n1. providing the asset directly to the model\n   (e.g., via file upload),\n```",
+              "createdAt": "2026-12-14T09:16:53Z",
+              "updatedAt": "2026-12-14T09:24:34Z"
+            },
+            {
+              "originalPosition": 21,
+              "body": "```suggestion\n2. providing or selecting the asset using\n   an unambiguous reference (such as a URL).\n```",
+              "createdAt": "2026-12-14T09:17:29Z",
+              "updatedAt": "2026-12-14T09:24:34Z"
+            }
+          ]
         }
       ]
     },
@@ -15205,21 +15257,21 @@
       "id": "PR_kwDOOWk1-s8AAAABPpNivg",
       "title": "Point to the vocabulary's \"Applying Preferences\" from Statements of Preference",
       "url": "https://github.com/ietf-wg-aipref/drafts/pull/261",
-      "state": "OPEN",
+      "state": "CLOSED",
       "author": "MarkAtwood",
       "authorAssociation": "NONE",
       "assignees": [],
       "labels": [],
       "body": "#166 was closed at the IETF 127 session on the basis that the enforcement language was taken out of the vocabulary draft. The vocabulary's Section 3.2 (\"Applying Preferences\", from #213) still says that a receiver \"has a choice whether to follow those preferences\", but the attachment draft says nothing on the subject, so a reader of attach alone could take a conveyed preference as binding.\n\nThis adds one sentence to Statements of Preference that points to that section instead of repeating it. It doesn't add new non-enforcement language or reopen #166.\n",
       "createdAt": "2026-11-16T20:46:20Z",
-      "updatedAt": "2026-11-17T19:04:42Z",
+      "updatedAt": "2026-12-14T09:28:36Z",
       "baseRepository": "ietf-wg-aipref/drafts",
       "baseRefName": "main",
       "baseRefOid": "63cd65c4a49d2f5c67bcee25d1057b21d999714a",
       "headRepository": "MarkAtwood/ietf-wg-aipref-drafts",
       "headRefName": "attach-applying-preferences",
       "headRefOid": "5a50a54880bca7e95734a800321c34d2c835f179",
-      "closedAt": null,
+      "closedAt": "2026-12-14T09:28:36Z",
       "mergedAt": null,
       "mergedBy": null,
       "mergeCommit": null,
