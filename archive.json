@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-15T19:11:29.678267+00:00",
+  "timestamp": "2026-12-24T05:40:09.416383+00:00",
   "repo": "ietf-wg-aipref/drafts",
   "labels": [
     {
@@ -4616,7 +4616,7 @@
       ],
       "body": "### Confirmation\n\n- [x] I have reviewed our [existing issues](https://github.com/ietf-wg-aipref/drafts/issues?q=state%3Aopen) and this issue is not present there.\n- [x] I have read and understand the [IETF NOTE WELL](https://www.ietf.org/about/note-well/).\n\n### Issue Description\n\nRegarding version 08 of [A Vocabulary For Expressing AI Usage Preferences](https://datatracker.ietf.org/doc/html/draft-ietf-aipref-attach), the \"AI Training\" and \"AI Use\" categories should have \"Generative\" in their name to reflect their scope.\n\nI understand that many in the working group view non-generative AI training and use categories (aka \"Classification AI Training\" and \"Classification AI Use\") to be harmful or undesirable. However, I think there is a substantial difference in discouraging the use of a preference and preventing the use of a preference. Even if there is broad agreement that non-generative AI categories are so unwanted that the initial vocabulary won't include them, the namespace shouldn't be used to prevent their definition (to to make their definition unnecessarily unwieldy).\n\n\n### Proposed Resolution\n\n1. \u00a74.1: \"AI Training\" should be \"Generative AI Training\"\n1. \u00a74.2: \"AI Use\" should be \"Generative AI Use\"\n3. \u00a76.1. Usage Category Labels:\n   1. `train-ai` should be `gen-ai-train` or similar\n   2. `ai-use` should be `gen-ai-use` or similar",
       "createdAt": "2026-12-04T07:57:57Z",
-      "updatedAt": "2026-12-14T09:42:33Z",
+      "updatedAt": "2026-12-22T10:28:36Z",
       "closedAt": null,
       "comments": [
         {
@@ -4625,6 +4625,13 @@
           "body": "I'm OK with changing section titles, but I think that these are clear enough without a `gen-` qualifier on the wire.  No one ever thinks of AI meaning non-generative applications of ML any more.  \"Generative\" is just a tool for us to avoid hitting those other uses with preferences.",
           "createdAt": "2026-12-14T09:42:33Z",
           "updatedAt": "2026-12-14T09:42:33Z"
+        },
+        {
+          "author": "TimidRobot",
+          "authorAssociation": "CONTRIBUTOR",
+          "body": "> I'm OK with changing section titles, but I think that these are clear enough without a `gen-` qualifier on the wire. No one ever thinks of AI meaning non-generative applications of ML any more. \"Generative\" is just a tool for us to avoid hitting those other uses with preferences.\n\nI kindly reject your broad generalization \ud83d\ude04  I don't think the namespace should be used to prevent someone from clearly communicating a non-generative AI preference. Forcing that preference to use `non-gen-train-ai` or similar is unnecessary. I don't think the 4 character savings (`gen-ai-train` vs `ai-train`) is worth the misleading category name.",
+          "createdAt": "2026-12-22T10:25:05Z",
+          "updatedAt": "2026-12-22T10:28:36Z"
         }
       ]
     }
